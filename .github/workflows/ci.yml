@@ -19,6 +19,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: \${{ matrix.node }}
+          node-version: ${{ matrix.node }}
       - run: node --check dist/verify.mjs
       - run: node dist/verify.mjs --vectors vectors/
