@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the PACT conformance action in your work, please cite it as below."
+title: "PACT conformance: a GitHub Action that verifies PACT payment trails"
+abstract: "A dependency-free GitHub Action that verifies a PACT agent payment trail in CI and fails the build on any rejection."
+version: 1.0.0
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/Balanov/pact-conformance"
+type: software
+authors:
+  - family-names: Balanov
+    given-names: Anton
+keywords:
+  - agents
+  - agent-payments
+  - conformance
+  - github-action
+  - attestation

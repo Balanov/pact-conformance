@@ -1,0 +1,21 @@
+# PACT conformance
+
+> A GitHub Action that verifies a PACT agent payment trail in CI and fails the build on any
+> rejection. Same rules as the reference implementation, bundled so the action is self-contained.
+> Node 20, zero dependencies, MIT.
+
+## Use
+
+- \`uses: Balanov/pact-conformance@v1\` with \`trail:\` and optional \`policy:\`.
+- Or \`vectors:\` to check an implementation against the conformance vectors.
+
+## Exit codes
+
+- 0 verified
+- 1 rejected (the rejection codes are printed)
+- 2 usage error
+
+## Boundaries
+
+A green check proves the trail is internally consistent and permitted. It does not prove that money
+moved, that a human approved anything, or that goods were delivered.

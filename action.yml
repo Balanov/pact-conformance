@@ -1,0 +1,21 @@
+name: "PACT conformance"
+description: "Verify that a PACT payment trail is internally consistent and permitted. Fails the build on any rejection."
+author: "Anton Balanov"
+branding:
+  icon: "shield"
+  color: "green"
+inputs:
+  trail:
+    description: "Path to the trail JSON file to verify."
+    required: true
+  policy:
+    description: "Optional path to a policy JSON file (max_amount, currency, allowed_merchants, consent_secret)."
+    required: false
+    default: ""
+  vectors:
+    description: "Optional path to a directory of conformance vectors to run instead of a trail."
+    required: false
+    default: ""
+runs:
+  using: "node20"
+  main: "dist/verify.mjs"
