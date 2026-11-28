@@ -17,6 +17,8 @@
 If your agent can spend money, somebody has to be able to check afterwards that what happened is
 what was agreed. This action does that check, in your CI, on every commit.
 
+PACT here means Protocol for Agent-initiated Commerce Transactions - the format in [github.com/Balanov/pact](https://github.com/Balanov/pact), not the unrelated PACT by openpactprotocol.
+
 ## Use
 
 Add it to a workflow that runs when a payment trail changes:

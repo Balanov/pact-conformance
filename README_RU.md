@@ -17,6 +17,8 @@
 Если ваш агент умеет тратить деньги, кто-то должен уметь потом проверить, что произошло именно то,
 о чём договорились. Этот action делает такую проверку в CI, на каждом коммите.
 
+PACT здесь — это Protocol for Agent-initiated Commerce Transactions, формат из [Balanov/pact](https://github.com/Balanov/pact), а не другой PACT от openpactprotocol.
+
 ## Использование
 
 ```yaml
