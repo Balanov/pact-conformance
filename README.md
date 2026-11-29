@@ -1,5 +1,6 @@
 <div align="center">
   <h1>PACT conformance</h1>
+  <p><a href="https://github.com/Balanov/pact-conformance/actions/workflows/ci.yml"><img src="https://github.com/Balanov/pact-conformance/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT license"></a> <a href="https://github.com/Balanov/pact-conformance"><img src="https://img.shields.io/github/stars/Balanov/pact-conformance?style=flat-square&label=stars" alt="Stars"></a></p>
   <p><strong>A GitHub Action that proves a PACT payment trail is verifiable.</strong></p>
   <p>one step in your CI · fails the build on any rejection · zero dependencies</p>
   <p>
@@ -85,6 +86,13 @@ implementation is the reference one - so a green badge means a second implementa
 - [PACT](https://github.com/Balanov/pact) - the format, the spec and the conformance vectors.
 - [attest](https://github.com/Balanov/attest) - the same verifier as a standalone Go binary.
 - [pact-store](https://github.com/Balanov/pact-store) - a reference merchant to produce a trail.
+
+## Related projects
+
+- [latch](https://github.com/Balanov/latch) - one tiny HTTPS contract between any agent and any service.
+- [verdict](https://github.com/Balanov/verdict) - a local semantic verifier for agent tool calls.
+- [held](https://github.com/Balanov/held) - held-out measurement for claimed AI and robot improvements.
+- [priemka](https://github.com/Balanov/priemka) - acceptance gates for AI systems before production.
 
 ## License
 
