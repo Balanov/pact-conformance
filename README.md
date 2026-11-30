@@ -94,6 +94,8 @@ implementation is the reference one - so a green badge means a second implementa
 - [held](https://github.com/Balanov/held) - held-out measurement for claimed AI and robot improvements.
 - [priemka](https://github.com/Balanov/priemka) - acceptance gates for AI systems before production.
 
+- [balanov.pro](https://balanov.pro/ai-agent-platform/) - the wider ecosystem: practical pages on AI agents, contracts and verification (in Russian).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
