@@ -11,6 +11,18 @@
   </p>
 </div>
 
+**The problem.** A payment trail in CI is only useful if the build fails when the trail is wrong.
+
+**What you get.**
+
+- A GitHub Action: point it at a trail, it fails the build on any rejection.
+- Zero dependencies, no account, no service.
+- Checks the same vectors the format publishes.
+- Ships a badge, so a passing implementation can show it.
+- Works for the reference implementation and for yours.
+- MIT.
+
+
 <div align="center">
   <p><strong>A receipt is not proof. The chain is.</strong></p>
 </div>
