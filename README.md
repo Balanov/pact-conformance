@@ -11,9 +11,23 @@
   </p>
 </div>
 
-[![Same amount. Missing consent.](docs/readme/field-note.svg)](https://github.com/Balanov/pact-conformance/blob/b14d2211379e9c1a96bd0a822336de07ddb048ea/vectors/no-consent.json)
+<a href="https://raw.githubusercontent.com/Balanov/pact-conformance/main/docs/readme/field-note.svg?inline=1"><img width="100%" src="https://raw.githubusercontent.com/Balanov/pact-conformance/main/docs/readme/field-note.svg?inline=1" alt="Same amount. Missing consent."></a>
 
-**[Inspect the no-consent vector](https://github.com/Balanov/pact-conformance/blob/b14d2211379e9c1a96bd0a822336de07ddb048ea/vectors/no-consent.json)** · Both examples show EUR 146. The second is rejected for a broken chain and missing consent. Neither is a real payment.
+<details>
+<summary><strong>Compare the two trails and the rejection codes</strong></summary>
+
+| Step | A · verified | B · rejected |
+|---|---|---|
+| Offer | EUR 146 | EUR 146 |
+| Consent | Present | Missing |
+| Commit | Linked | Chain break |
+| Receipt | EUR 146 | EUR 146 |
+
+The verifier returned `chain_break` and `missing_consent` for B. A consistent record cannot establish that a person actually agreed or that funds changed hands.
+
+**[Inspect the no-consent vector](https://github.com/Balanov/pact-conformance/blob/b14d2211379e9c1a96bd0a822336de07ddb048ea/vectors/no-consent.json)**
+
+</details>
 
 **The problem.** A payment trail in CI is only useful if the build fails when the trail is wrong.
 
