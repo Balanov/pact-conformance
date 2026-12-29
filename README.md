@@ -11,6 +11,10 @@
   </p>
 </div>
 
+[![Same amount. Missing consent.](docs/readme/field-note.svg)](https://github.com/Balanov/pact-conformance/blob/b14d2211379e9c1a96bd0a822336de07ddb048ea/vectors/no-consent.json)
+
+**[Inspect the no-consent vector](https://github.com/Balanov/pact-conformance/blob/b14d2211379e9c1a96bd0a822336de07ddb048ea/vectors/no-consent.json)** · Both examples show EUR 146. The second is rejected for a broken chain and missing consent. Neither is a real payment.
+
 **The problem.** A payment trail in CI is only useful if the build fails when the trail is wrong.
 
 **What you get.**
